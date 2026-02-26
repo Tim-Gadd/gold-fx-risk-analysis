@@ -8,7 +8,7 @@
 
 Swedish investors buying gold take on two separate risk exposures: the commodity itself and the USD/SEK exchange rate. This project quantifies how much each component contributes to total portfolio risk, models time-varying volatility, and estimates tail risk using industry-standard measures.
 
-The main finding is that currency exposure accounts for roughly a third of total SEK variance but is not a statistically significant return driver at monthly frequency — which shifts the hedge decision from a return question to a risk mandate question.
+The main finding is that currency exposure accounts for roughly a third of total SEK variance but is not a statistically significant return driver at monthly frequency, which shifts the hedge decision from a return question to a risk mandate question.
 
 ## Methods
 
